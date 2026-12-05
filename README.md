@@ -1,4 +1,4 @@
-﻿# HDMI Display Reset (Windows 10/11 — NVIDIA & AMD Radeon)
+﻿# HDMI Display Reset Tool (Windows 10/11 — NVIDIA & AMD Radeon)
 
 **A one-click Windows tool to fix HDMI "No Signal" and restore external monitor mirroring/extending on laptops with NVIDIA + AMD Radeon graphics.**
 
