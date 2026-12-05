@@ -39,7 +39,7 @@ Because HDMI output on hybrid-graphics laptops relies on both adapters working t
 
 ```mermaid
 flowchart TD
-    A["Double-click HDMI_Display_Reset_v4.vbs"] --> B["Approve Administrator (UAC) Prompt"]
+    A["Double-click HDMI_Display_Reset_v5.vbs"] --> B["Approve Administrator (UAC) Prompt"]
     B --> C{"NVIDIA or AMD GPU found?"}
     C -- "No (e.g. Intel-only)" --> G["Shows compatibility notice & exits"]
     C -- "Yes" --> D{"Are all GPUs Status = OK?"}
@@ -55,10 +55,11 @@ flowchart TD
 
 | Version | File(s) | Description |
 | :--- | :--- | :--- |
-| **v4.0** *(Recommended)* | `HDMI_Display_Reset_v4.vbs` + `HDMI_Display_Reset_v4.ps1` | **Silent GUI version with author signature in pop-up (no CMD window).** Same smart checks as v3, plus displays `Tool by Suresh Jonnalagadda` and the repo link inside the pop-up. |
+| **v5.0** *(Recommended)* | `v5/HDMI_Display_Reset_v5.vbs` | **Single standalone file (no .ps1 needed, no CMD window).** Combines v4 into one self-contained .vbs file you can save anywhere and double-click. |
+| **v4.0** | `v4/HDMI_Display_Reset_v4.vbs` + `v4/HDMI_Display_Reset_v4.ps1` | **Silent GUI version with author signature in pop-up (no CMD window).** Same smart checks as v3, plus displays `Tool by Suresh Jonnalagadda` and the repo link inside the pop-up. |
 | **v3.0** | `HDMI_Display_Reset_v4.vbs` + `HDMI_Display_Reset_v4.ps1` | **Silent GUI version (no Command Prompt window).** Checks for NVIDIA/AMD GPUs, skips changes if both are already `OK`, fixes disabled/error adapters, and shows a pop-up with full GPU names, driver versions, and status (auto-closes after 15 seconds). |
-| **v2.0** | `HDMI_Display_Reset_v2.bat` | Smart Command Prompt version with pre-check and pop-up window. |
-| **v1.0** | `HDMI_Display_Reset_v1.bat` | Original Command Prompt script that always enables and restarts both display adapters (`pnputil`). |
+| **v2.0** | `v2/HDMI_Display_Reset_v2.bat` | Smart Command Prompt version with pre-check and pop-up window. |
+| **v1.0** | `v1/HDMI_Display_Reset_v1.bat` | Original Command Prompt script that always enables and restarts both display adapters (`pnputil`). |
 
 ---
 

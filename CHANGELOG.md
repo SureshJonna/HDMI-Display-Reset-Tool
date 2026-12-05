@@ -1,5 +1,8 @@
 ﻿# Changelog
 
+## v5.0 (2026-12-06)
+- Combined .vbs and .ps1 into a **single standalone file** (5/HDMI_Display_Reset_v5.vbs) using embedded PowerShell (-EncodedCommand).
+- Organized all versions into separate folders (1/, 2/, 3/, 4/, 5/).
 ## v4.0 (2026-12-06)
 - Added author signature (Tool by Suresh Jonnalagadda and repository URL) directly inside the pop-up status window (HDMI_Display_Reset_v4.vbs + HDMI_Display_Reset_v4.ps1).
 ## v3.0 (2026-12-05)
