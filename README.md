@@ -55,7 +55,8 @@ flowchart TD
 
 | Version | File(s) | Description |
 | :--- | :--- | :--- |
-| **v5.0** *(Recommended)* | `v5/HDMI_Display_Reset_v5.vbs` | **Single standalone file (no .ps1 needed, no CMD window).** Combines v4 into one self-contained .vbs file you can save anywhere and double-click. |
+| **v6.0** *(Recommended)* | `v6/HDMI_Display_Reset_v6.exe` | **Standalone `.exe` — no installation required, just double-click to run.** Native Windows GUI window (no CMD window, no `.vbs` warning), checks NVIDIA/AMD adapters, skips if already `OK`, and resets errored adapters automatically. |
+| **v5.0** | `v5/HDMI_Display_Reset_v5.vbs` | **Single standalone `.vbs` file (no .ps1 needed, no CMD window).** |
 | **v4.0** | `v4/HDMI_Display_Reset_v4.vbs` + `v4/HDMI_Display_Reset_v4.ps1` | **Silent GUI version with author signature in pop-up (no CMD window).** Same smart checks as v3, plus displays `Tool by Suresh Jonnalagadda` and the repo link inside the pop-up. |
 | **v3.0** | `HDMI_Display_Reset_v4.vbs` + `HDMI_Display_Reset_v4.ps1` | **Silent GUI version (no Command Prompt window).** Checks for NVIDIA/AMD GPUs, skips changes if both are already `OK`, fixes disabled/error adapters, and shows a pop-up with full GPU names, driver versions, and status (auto-closes after 15 seconds). |
 | **v2.0** | `v2/HDMI_Display_Reset_v2.bat` | Smart Command Prompt version with pre-check and pop-up window. |
@@ -64,10 +65,11 @@ flowchart TD
 ---
 
 ## How to Use
-1. Download or clone this repository.
-2. Double-click **`HDMI_Display_Reset_v4.vbs`** (recommended).
+**No installation required** — it is a standalone `.exe` file.
+1. Download **`HDMI_Display_Reset_v6.0.zip`** from the **[Releases](https://github.com/SureshJonna/HDMI-Display-Reset-Tool/releases)** page and extract **`HDMI_Display_Reset_v6.exe`**.
+2. Double-click **`HDMI_Display_Reset_v6.exe`**.
 3. Click **Yes** on the Windows **User Account Control (UAC)** Administrator prompt.
-4. A pop-up window will appear confirming the status and driver versions of your NVIDIA and AMD Radeon graphics cards (it closes automatically after 15 seconds).
+4. A clean status window will appear confirming the status and driver versions of your NVIDIA and AMD Radeon graphics cards.
 
 ---
 

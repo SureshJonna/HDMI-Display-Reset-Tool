@@ -1,5 +1,9 @@
 ﻿# Changelog
 
+## v6.0 (2026-12-06)
+- Compiled a standalone native Windows executable (`v6/HDMI_Display_Reset_v6.exe`) — **no installation required**, just double-click to run.
+- Renamed repository to `HDMI-Display-Reset-Tool`.
+
 ## v5.0 (2026-12-06)
 - Combined .vbs and .ps1 into a **single standalone file** (5/HDMI_Display_Reset_v5.vbs) using embedded PowerShell (-EncodedCommand).
 - Organized all versions into separate folders (1/, 2/, 3/, 4/, 5/).
