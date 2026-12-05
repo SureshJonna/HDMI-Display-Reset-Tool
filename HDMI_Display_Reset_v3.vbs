@@ -1,7 +1,7 @@
 ' ============================================================================
 ' Tool Name   : HDMI_Display_Reset_v3.vbs (Version 3.0)
 ' Created On  : December 5, 2026
-' Author      : Suresh Janalagadda
+' Author      : Suresh Jonnalagadda
 ' Purpose     : Silent launcher for HDMI_Display_Reset_v3.ps1.
 '               Runs with zero Command Prompt (CMD) window and shows only
 '               the Windows pop-up status window.

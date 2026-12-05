@@ -2,7 +2,7 @@
 REM ============================================================================
 REM Tool Name   : HDMI_Display_Reset_v2.bat (Version 2.0)
 REM Created On  : December 5, 2026
-REM Author      : Suresh Janalagadda
+REM Author      : Suresh Jonnalagadda
 REM Purpose     : Fixes HDMI "No Signal" / failure to mirror or extend to an
 REM               external monitor when Windows disables or fails to load
 REM               NVIDIA or AMD Radeon display drivers (Code 22 / Code 31).

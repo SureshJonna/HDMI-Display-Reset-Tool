@@ -1,7 +1,7 @@
 ﻿<#
 Tool Name   : HDMI_Display_Reset_v3.ps1 (Version 3.0)
 Created On  : December 5, 2026
-Author      : Suresh Janalagadda
+Author      : Suresh Jonnalagadda
 Purpose     : Fixes HDMI "No Signal" / failure to mirror or extend to an external
               monitor on Windows 10/11 hybrid-graphics laptops (NVIDIA + AMD Radeon)
               without showing any Command Prompt window.

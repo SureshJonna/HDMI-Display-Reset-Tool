@@ -2,7 +2,7 @@
 
 **A one-click Windows tool to fix HDMI "No Signal" and restore external monitor mirroring/extending on laptops with NVIDIA + AMD Radeon graphics.**
 
-- **Author:** Suresh Janalagadda
+- **Author:** Suresh Jonnalagadda
 - **Platform:** Windows 10 / Windows 11 (64-bit)
 - **Supported GPUs:** NVIDIA GeForce + AMD Radeon
 - **License:** All Rights Reserved (Personal Use Only)
