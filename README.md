@@ -1,6 +1,6 @@
 ﻿# HDMI Display Reset Tool (Windows 10/11 — NVIDIA & AMD Radeon)
 
-**A one-click Windows tool to fix HDMI "No Signal" and restore external monitor mirroring/extending on laptops with NVIDIA + AMD Radeon graphics.**
+**Use this tool when your secondary screen (external HDMI monitor) is not working or shows "No Signal" even though the HDMI cable is connected.**
 
 - **Author:** Suresh Jonnalagadda
 - **Platform:** Windows 10 / Windows 11 (64-bit)
@@ -55,7 +55,8 @@ flowchart TD
 
 | Version | File(s) | Description |
 | :--- | :--- | :--- |
-| **v6.0** *(Recommended)* | `v6/HDMI_Display_Reset_v6.exe` | **Standalone `.exe` — no installation required, just double-click to run.** Native Windows GUI window (no CMD window, no `.vbs` warning), checks NVIDIA/AMD adapters, skips if already `OK`, and resets errored adapters automatically. |
+| **v6.1** *(Recommended)* | `v6.1/HDMI_Display_Reset_v6.1.exe` | **Standalone `.exe` — no installation required, just double-click to run.** Highlights that it fixes secondary HDMI screens showing "No Signal" even when the HDMI cable is connected, and confirms when all NVIDIA/AMD drivers are working properly. |
+| **v6.0** | `v6/HDMI_Display_Reset_v6.exe` | **Standalone `.exe`** — native Windows GUI window (no CMD window, no `.vbs` warning). |
 | **v5.0** | `v5/HDMI_Display_Reset_v5.vbs` | **Single standalone `.vbs` file (no .ps1 needed, no CMD window).** |
 | **v4.0** | `v4/HDMI_Display_Reset_v4.vbs` + `v4/HDMI_Display_Reset_v4.ps1` | **Silent GUI version with author signature in pop-up (no CMD window).** Same smart checks as v3, plus displays `Tool by Suresh Jonnalagadda` and the repo link inside the pop-up. |
 | **v3.0** | `HDMI_Display_Reset_v4.vbs` + `HDMI_Display_Reset_v4.ps1` | **Silent GUI version (no Command Prompt window).** Checks for NVIDIA/AMD GPUs, skips changes if both are already `OK`, fixes disabled/error adapters, and shows a pop-up with full GPU names, driver versions, and status (auto-closes after 15 seconds). |
@@ -66,8 +67,8 @@ flowchart TD
 
 ## How to Use
 **No installation required** — it is a standalone `.exe` file.
-1. Download **`HDMI_Display_Reset_v6.0.zip`** from the **[Releases](https://github.com/SureshJonna/HDMI-Display-Reset-Tool/releases)** page and extract **`HDMI_Display_Reset_v6.exe`**.
-2. Double-click **`HDMI_Display_Reset_v6.exe`**.
+1. Download **`HDMI_Display_Reset_v6.1.zip`** from the **[Releases](https://github.com/SureshJonna/HDMI-Display-Reset-Tool/releases)** page and extract **`HDMI_Display_Reset_v6.1.exe`**.
+2. Double-click **`HDMI_Display_Reset_v6.1.exe`**.
 3. Click **Yes** on the Windows **User Account Control (UAC)** Administrator prompt.
 4. A clean status window will appear confirming the status and driver versions of your NVIDIA and AMD Radeon graphics cards.
 

@@ -1,5 +1,9 @@
 ﻿# Changelog
 
+## v6.1 (2026-12-06)
+- Highlighted the core purpose in both the tool window and `README.md`: **fixes secondary HDMI screens showing "No Signal" even when the HDMI cable is connected**.
+- Updated the status window to confirm when all NVIDIA & AMD graphics drivers are working and the secondary screen is ready.
+
 ## v6.0 (2026-12-06)
 - Compiled a standalone native Windows executable (`v6/HDMI_Display_Reset_v6.exe`) — **no installation required**, just double-click to run.
 - Renamed repository to `HDMI-Display-Reset-Tool`.
