@@ -1,5 +1,7 @@
 ﻿# Changelog
 
+## v4.0 (2026-12-06)
+- Added author signature (Tool by Suresh Jonnalagadda and repository URL) directly inside the pop-up status window (HDMI_Display_Reset_v4.vbs + HDMI_Display_Reset_v4.ps1).
 ## v3.0 (2026-12-05)
 - Added silent VBScript launcher (`HDMI_Display_Reset_v3.vbs`) + PowerShell worker (`HDMI_Display_Reset_v3.ps1`) with **no Command Prompt window**.
 - Dynamically detects NVIDIA and AMD Radeon adapters across Windows 10/11 laptops.

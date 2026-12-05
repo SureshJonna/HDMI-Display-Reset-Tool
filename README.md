@@ -39,7 +39,7 @@ Because HDMI output on hybrid-graphics laptops relies on both adapters working t
 
 ```mermaid
 flowchart TD
-    A["Double-click HDMI_Display_Reset_v3.vbs"] --> B["Approve Administrator (UAC) Prompt"]
+    A["Double-click HDMI_Display_Reset_v4.vbs"] --> B["Approve Administrator (UAC) Prompt"]
     B --> C{"NVIDIA or AMD GPU found?"}
     C -- "No (e.g. Intel-only)" --> G["Shows compatibility notice & exits"]
     C -- "Yes" --> D{"Are all GPUs Status = OK?"}
@@ -55,7 +55,8 @@ flowchart TD
 
 | Version | File(s) | Description |
 | :--- | :--- | :--- |
-| **v3.0** *(Recommended)* | `HDMI_Display_Reset_v3.vbs` + `HDMI_Display_Reset_v3.ps1` | **Silent GUI version (no Command Prompt window).** Checks for NVIDIA/AMD GPUs, skips changes if both are already `OK`, fixes disabled/error adapters, and shows a pop-up with full GPU names, driver versions, and status (auto-closes after 15 seconds). |
+| **v4.0** *(Recommended)* | `HDMI_Display_Reset_v4.vbs` + `HDMI_Display_Reset_v4.ps1` | **Silent GUI version with author signature in pop-up (no CMD window).** Same smart checks as v3, plus displays `Tool by Suresh Jonnalagadda` and the repo link inside the pop-up. |
+| **v3.0** | `HDMI_Display_Reset_v4.vbs` + `HDMI_Display_Reset_v4.ps1` | **Silent GUI version (no Command Prompt window).** Checks for NVIDIA/AMD GPUs, skips changes if both are already `OK`, fixes disabled/error adapters, and shows a pop-up with full GPU names, driver versions, and status (auto-closes after 15 seconds). |
 | **v2.0** | `HDMI_Display_Reset_v2.bat` | Smart Command Prompt version with pre-check and pop-up window. |
 | **v1.0** | `HDMI_Display_Reset_v1.bat` | Original Command Prompt script that always enables and restarts both display adapters (`pnputil`). |
 
@@ -63,7 +64,7 @@ flowchart TD
 
 ## How to Use
 1. Download or clone this repository.
-2. Double-click **`HDMI_Display_Reset_v3.vbs`** (recommended).
+2. Double-click **`HDMI_Display_Reset_v4.vbs`** (recommended).
 3. Click **Yes** on the Windows **User Account Control (UAC)** Administrator prompt.
 4. A pop-up window will appear confirming the status and driver versions of your NVIDIA and AMD Radeon graphics cards (it closes automatically after 15 seconds).
 
